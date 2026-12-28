@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yıllık — 2026’dan 2027’ye</title>
+<link rel="icon" type="image/png" sizes="64x64" href="favicon.png?v=2">
+<link rel="stylesheet" href="style.css">
+<header>
+<a class="brand" href="#kapak">Yıllık<span>.</span>
+</a>
+<nav>
+<a href="#gundem">2026 Gündemi</a>
+<a href="#takvim">2027 Takvimi</a>
+<a href="#tahmin">Tahminler</a>
+<a href="#cekim">Çekim Notları</a>
+</nav>
+<button class="save" id="show">
+</button>
+</header>
+<main id="kapak">
+<div>
+<div class="tag">Yıl sonu dosyası</div>
+<h1>2026’ya bakış,<br>
+<em>2027’ye doğru</em>
+</h1>
+<p>Yapay zekâdan geçim derdine, Ay yolculuğundan sosyal medyaya… Bu yıl hayatımızda ne değişti, gelecek yıl bizi neler bekliyor?</p>
+<div class="tools">
+<a class="read" href="#gundem">Dosyayı oku</a>28 Aralık 2026</div>
+</div>
+<img src="assets/kapak.webp" alt="İstanbul silüeti, vapur ve astronottan oluşan kapak kolajı">
+</main>
+<section hidden id="gundem" aria-label="2026 gündemi" aria-roledescription="Slayt gösterisi">
+<div id="deck">
+<div id="news">
+</div>
+</div>
+<div class="controls">
+<button id="prev">Önceki</button>
+<div class="meter">
+<span id="count" aria-live="polite">
+</span>
+<input type="range" id="range" min="1" aria-label="Slayt seç">
+</div>
+<button id="next">Sonraki</button>
+</div>
+</section>
+<section hidden id="takvim">
+<h2 class="under">2027 takvimi</h2>
+</section>
+<section hidden id="tahmin">
+<h2 class="under">2027 için tahminler</h2>
+</section>
+<section hidden id="cekim">
+<div class="title under">
+<h2>Çekim notları</h2>
+<button id="reset">Sıfırla</button>
+</div>
+<div id="notes">
+</div>
+</section>
+<dialog>
+<div class="title under">
+<h2>Kaydettiklerim</h2>
+<button onclick="this.closest('dialog').close()">Kapat</button>
+</div>
+<div id="saved">
+</div>
+</dialog>
+<dialog id="source" aria-labelledby="sourceName" aria-describedby="sourceHint">
+<div class="sourceBar">
+<h2 id="sourceName">
+</h2>
+<a id="external" target="_blank" rel="noopener noreferrer">Yeni sekmede aç</a>
+<button autofocus id="closeSource" aria-label="Kaynağı kapat">×</button>
+</div>
+<div id="preview"></div>
+<iframe hidden title="Kaynak sayfası" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
+<div id="sourceHint">
+<span>Yıllık · Kaynak önizlemesi</span>
+<button hidden id="live">Siteyi göster</button>
+</div>
+</dialog>
+<template id="bookmark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3H19V21L12 16L5 21Z"/></svg></template>
+<script type="module" src="app.js">
+</script>
+</html>

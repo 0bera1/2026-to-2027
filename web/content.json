@@ -1,0 +1,547 @@
+{
+  "stories": [
+    {
+      "id": "news-0",
+      "date": "2026-04-01",
+      "category": "Bilim",
+      "title": "Yarım asır sonra yeniden Ay’ın çevresinde",
+      "body": "Artemis II ile dört astronot 1 Nisan’da yola çıktı. Yaklaşık on gün süren yolculukta Ay’ın çevresini dolaşıp Dünya’ya döndüler. Görevde yüzeye iniş yapılmadı.",
+      "url": "https://www.nasa.gov/mission/artemis-ii/",
+      "image": "assets/foto-0.webp",
+      "tile": 0,
+      "alt": "Ay yüzeyinden Dünya"
+    },
+    {
+      "id": "news-1",
+      "date": "2026-09-22",
+      "category": "Teknoloji",
+      "title": "GPT-6 ile bilgisayar başında iş bölümü",
+      "body": "OpenAI, GPT-6 ailesine Sol ve Luna modellerini ekledi. Model bir web sitesi hazırlayıp tarayıcıda çalışmasını da kontrol edebiliyor. Peki ortaya çıkan işi denetlemek için ne kadar zaman ayırıyoruz?",
+      "url": "https://openai.com/index/gpt-6-astra/",
+      "image": "assets/foto-0.webp",
+      "tile": 1,
+      "alt": "Bilgisayar başında yazılımcı"
+    },
+    {
+      "id": "news-2",
+      "date": "2026-12-03",
+      "category": "Ekonomi",
+      "title": "Kasımda yıllık enflasyon %30,08 oldu",
+      "body": "TÜİK’e göre gıda ve alkolsüz içeceklerde yıllık artış %31,50, konut ve enerji grubunda %39,82 oldu. Bir ailenin bütçesinde hangi kalem ağır basıyorsa hissettiği artış da değişiyor.",
+      "url": "https://veriportali.tuik.gov.tr/Bulten/Index?p=Tuketici-Fiyat-Endeksi-Kasim-2026-58299",
+      "image": "assets/foto-0.webp",
+      "tile": 2,
+      "alt": "Market alışverişi"
+    },
+    {
+      "id": "news-3",
+      "date": "2026-11-01",
+      "category": "Toplum",
+      "title": "Sosyal medyada yaş doğrulaması başladı",
+      "body": "Türkiye’de 1 Kasım’da yeni hesaplar için yaş doğrulaması başladı. Düzenleme 15 yaş altına hizmet sunulmamasını, 15–18 yaş grubu için de özel koruma önlemlerini öngörüyor.",
+      "url": "https://www.aa.com.tr/tr/gundem/-sosyal-medyada-yas-sinirlamasina-iliskin-yonetmelik-resmi-gazetede/4084136",
+      "image": "assets/foto-0.webp",
+      "tile": 3,
+      "alt": "Telefonda sosyal medya kullanımı"
+    },
+    {
+      "id": "news-4",
+      "date": "2026-12-22",
+      "category": "Sağlık",
+      "title": "Melanom aşısına öncelikli değerlendirme",
+      "body": "ABD’de FDA, belirli melanom hastaları için geliştirilen kişiselleştirilmiş aşı adayını öncelikli incelemeye aldı. Tedavinin kullanımına onay verilmesi ayrı bir aşama.",
+      "url": "https://www.reuters.com/legal/litigation/us-fda-grants-priority-review-merck-modernas-personalized-cancer-vaccine-2026-12-22/",
+      "image": "assets/foto-1.webp",
+      "tile": 0,
+      "alt": "Laboratuvarda aşı şişesi"
+    },
+    {
+      "id": "news-5",
+      "date": "2026-04-01",
+      "category": "Teknoloji",
+      "title": "Türkiye’de 5G dönemi başladı",
+      "body": "Nisan ayında 81 il merkezinde 5G hizmete girdi. Kapsama alanının iki yılda ülke geneline genişletilmesi planlanıyor.",
+      "url": "https://www.invest.gov.tr/en/news/news-from-turkey/pages/turkiye-activates-nationwide-5g-infrastructure.aspx",
+      "image": "assets/foto-1.webp",
+      "tile": 1,
+      "alt": "İstanbul’da baz istasyonu"
+    },
+    {
+      "id": "news-6",
+      "date": "2026-12-21",
+      "category": "Teknoloji",
+      "title": "Claude’un yeni modelleri görsel işlere odaklandı",
+      "body": "Anthropic 21 Aralık’ta Opus 5.6 ve Sonnet 5.6’yı tanıttı. Şirket özellikle grafik okuma, arayüz geliştirme ve üç boyutlu tasarımdaki ilerlemelere dikkat çekti.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "image": "assets/foto-1.webp",
+      "tile": 2,
+      "alt": "Üç boyutlu tasarım çalışması"
+    },
+    {
+      "id": "news-7",
+      "date": "2026-08-02",
+      "category": "Teknoloji",
+      "title": "Avrupa’da yapay zekâ için şeffaflık kuralları",
+      "body": "AB’de ağustosta uygulanmaya başlayan hükümler arasında belirli yapay içeriklerin işaretlenmesi ve sohbet robotlarının kendini tanıtması da yer aldı.",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act",
+      "image": "assets/foto-1.webp",
+      "tile": 3,
+      "alt": "Avrupa Birliği bayrağı"
+    },
+    {
+      "id": "news-8",
+      "date": "2026-12-22",
+      "category": "Ekonomi",
+      "title": "Yeni asgari ücret açıklandı",
+      "body": "22 Aralık’ta 2027 için net asgari ücret 36.521,10 TL olarak açıklandı. Artış yaklaşık %30.",
+      "url": "https://www.csgb.gov.tr/tr/haberler/2027-yilinda-gecerli-olacak-yeni-asgari-ucret-36-bin-521-lira-olarak-belirlendi/",
+      "image": "assets/foto-2.webp",
+      "tile": 0,
+      "alt": "Türk lirası banknotlar"
+    },
+    {
+      "id": "news-9",
+      "date": "2026-03",
+      "category": "Ekonomi",
+      "title": "Hürmüz’deki kesintiler enerji piyasalarını sarstı",
+      "body": "Orta Doğu’daki savaş petrol ve doğal gaz sevkiyatını aksattı. Uluslararası Enerji Ajansı, ithalata bağımlı ülkelerde maliyetlerin tüketiciye yansıdığına dikkat çekti.",
+      "url": "https://www.iea.org/reports/world-energy-outlook-2026/executive-summary",
+      "image": "assets/foto-2.webp",
+      "tile": 1,
+      "alt": "Boğazdan geçen petrol tankeri"
+    },
+    {
+      "id": "news-10",
+      "date": "2026-09-20",
+      "category": "Teknoloji",
+      "title": "Milli hızlı tren raylara indi",
+      "body": "225 km/s işletme hızı için tasarlanan elektrikli trenin yol testlerine ve seri üretimine başlandı. İlk set sekiz vagonlu ve 577 yolcu kapasiteli.",
+      "url": "https://turasas.gov.tr/haberdetay/milli-hizli-tren-de-seri-uretim-basladi",
+      "image": "assets/foto-2.webp",
+      "tile": 2,
+      "alt": "Elektrikli hızlı tren"
+    },
+    {
+      "id": "news-11",
+      "date": "2026-11-20",
+      "category": "Sağlık",
+      "title": "Avrupa’da grip sezonu başladı",
+      "body": "Dünya Sağlık Örgütü 20 Kasım’da Avrupa bölgesinde mevsimsel grip sezonunun başladığını duyurdu. Başlangıç tarihi olağan aralıktaydı.",
+      "url": "https://www.who.int/europe/news/item/26-11-2026-with-the-influenza-season-under-way--who-urges-those-at-most-risk-to-get-vaccinated",
+      "image": "assets/foto-2.webp",
+      "tile": 3,
+      "alt": "Toplu taşımada maskeli yolcu"
+    },
+    {
+      "id": "news-12",
+      "date": "2026-10-05",
+      "category": "Bilim",
+      "title": "Işıkla sinir hücrelerini inceleyenlere Nobel",
+      "body": "Tıp ödülü optogenetik alanındaki çalışmalarıyla Peter Hegemann, Georg Nagel ve Karl Deisseroth’a verildi. Bu yöntem, sinir hücrelerinin hafıza ve davranıştaki rolünü araştırmayı mümkün kılıyor.",
+      "url": "https://news.ki.se/the-nobel-prize-to-the-pioneers-of-optogenetics-peter-hegemann-georg-nagel-and-karl-deisseroth",
+      "image": "assets/foto-3.webp",
+      "tile": 0,
+      "alt": "Sinir hücresi"
+    },
+    {
+      "id": "news-13",
+      "date": "2026-11-06",
+      "category": "Sağlık",
+      "title": "Dijital organ bağışı beyanları 188 bine ulaştı",
+      "body": "Sağlık Bakanlığı, e-Devlet ve e-Nabız üzerinden organ bağışı kararını bildirenlerin sayısını kasımda açıkladı. Bu rakam bağış beyanlarını ifade ediyor.",
+      "url": "https://www.saglik.gov.tr/TR-126957/bakan-memisoglu-turkiye-organ-nakli-kuruluslari-koordinasyon-dernegi-xvi-kongresine-katildi.html",
+      "image": "assets/foto-3.webp",
+      "tile": 1,
+      "alt": "Ellerde tutulan kâğıt kalp"
+    },
+    {
+      "id": "news-14",
+      "date": "2026-11-09",
+      "category": "İklim",
+      "title": "Dünya en sıcak dört yılından birini yaşıyor",
+      "body": "Dünya Meteoroloji Örgütü kasım raporunda ocak–eylül ortalamasının sanayi öncesi dönemin 1,47 °C üzerinde olduğunu bildirdi.",
+      "url": "https://wmo.int/media/press-release/state-of-climate-2026-gives-new-meaning-phrase-charts",
+      "image": "assets/foto-3.webp",
+      "tile": 2,
+      "alt": "Kuraklık"
+    },
+    {
+      "id": "news-15",
+      "date": "2026-11-23",
+      "category": "İklim",
+      "title": "Antalya’da COP31 sona erdi",
+      "body": "İklim zirvesinde enerji dönüşümü ve teknolojiye erişim konularında ilerleme kaydedildi. Başkanlığın önerdiği ortak karar üzerinde uzlaşı sağlanamadı.",
+      "url": "https://unfccc.int/news/cop31-delivers-important-progress-across-negotiations-and-action-agenda-advancing-implementation-but",
+      "image": "assets/foto-3.webp",
+      "tile": 3,
+      "alt": "İklim konferansı"
+    },
+    {
+      "id": "news-16",
+      "date": "2026-04",
+      "category": "İklim",
+      "title": "Rüzgâr ve güneş ilk kez kömürü geçti",
+      "body": "Nisan ayında Türkiye’de rüzgâr ve güneşten elde edilen toplam elektrik, aylık üretimde ilk kez kömürü geride bıraktı.",
+      "url": "https://www.anadoluajansi.gov.tr/tr/ekonomi/enerjide-2026-boyle-gecti/4170666",
+      "image": "assets/foto-4.webp",
+      "tile": 0,
+      "alt": "Güneş panelleri ve rüzgâr türbinleri"
+    },
+    {
+      "id": "news-17",
+      "date": "2026-07-21",
+      "category": "Toplum",
+      "title": "Fransa’da sosyal medya için 15 yaş kararı",
+      "body": "Fransa parlamentosu temmuzda 15 yaş altındaki çocukların sosyal medyaya erişimini sınırlayan düzenlemeyi kabul etti.",
+      "url": "https://live.euronext.com/en/financial-news/french-parliament-backs-social-media-ban-children-under-15",
+      "image": "assets/foto-4.webp",
+      "tile": 1,
+      "alt": "Paris’te telefon kullanımı"
+    },
+    {
+      "id": "news-18",
+      "date": "2026-07-19",
+      "category": "Spor",
+      "title": "Dünya Kupası İspanya’nın",
+      "body": "48 takımın katıldığı turnuvada İspanya, Arjantin’i uzatmalarda 1-0 yenerek ikinci kez dünya şampiyonu oldu.",
+      "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights",
+      "image": "assets/foto-4.webp",
+      "tile": 2,
+      "alt": "Futbol kupası"
+    },
+    {
+      "id": "news-19",
+      "date": "2026-05-20",
+      "category": "Spor",
+      "title": "İstanbul’da kupa Aston Villa’ya gitti",
+      "body": "Beşiktaş Stadyumu’ndaki Avrupa Ligi finalinde Aston Villa, Freiburg’u 3-0 yendi.",
+      "url": "https://www.uefa.com/uefaeuropaleague/news/02a5-20ac3759bba4-7f91e47690b9-1000/",
+      "image": "assets/foto-4.webp",
+      "tile": 3,
+      "alt": "İstanbul’da futbol stadyumu"
+    },
+    {
+      "id": "news-20",
+      "date": "2026-01-05",
+      "category": "Teknoloji",
+      "title": "NVIDIA, Rubin platformunu tanıttı",
+      "body": "NVIDIA, Las Vegas’taki CES fuarında yapay zekâ veri merkezleri için geliştirdiği Rubin platformunu anlattı. Birlikte çalışan altı çip, modellerin eğitimi ve kullanımı için gereken hesaplama yükünü paylaşıyor.",
+      "url": "https://blogs.nvidia.com/blog/2026-ces-special-presentation/",
+      "image": "assets/foto-5.webp",
+      "tile": 0,
+      "alt": "İşlemci"
+    },
+    {
+      "id": "news-21",
+      "date": "2026-02-24",
+      "category": "Teknoloji",
+      "title": "Dört şehirde daha sürücüsüz taksi dönemi",
+      "body": "Waymo, Dallas, Houston, San Antonio ve Orlando’da ilk yolcularını kabul etmeye başladı. Şirket ilk kez aynı gün dört şehirde halka açık sürücüsüz yolculuk hizmeti başlattı.",
+      "url": "https://waymo.com/blog/2026/02/dallas-houston-san-antonio-orlando/",
+      "image": "assets/foto-5.webp",
+      "tile": 1,
+      "alt": "Sürücüsüz taksi"
+    },
+    {
+      "id": "news-22",
+      "date": "2026-02-25",
+      "category": "Teknoloji",
+      "title": "Galaxy S26 Ultra’ya yandan bakınca ne görünüyor?",
+      "body": "Samsung, San Francisco’da Galaxy S26 ailesini tanıttı. Ultra modelindeki gizlilik ekranı, toplu taşımada yan koltuktan ekrana bakanların görebileceği içeriği sınırlıyor.",
+      "url": "https://news.samsung.com/tr/galaxy-s26-serisine-ilk-bakis-samsungun-simdiye-kadarki-en-sezgisel-ai-telefonu",
+      "image": "assets/foto-5.webp",
+      "tile": 2,
+      "alt": "Telefona bakan yolcu"
+    },
+    {
+      "id": "news-23",
+      "date": "2026-03-04",
+      "category": "Teknoloji",
+      "title": "Apple, 599 dolarlık MacBook Neo’yu duyurdu",
+      "body": "MacBook Neo’nun ABD başlangıç fiyatı 599 dolar, eğitim fiyatı ise 499 dolar olarak açıklandı. Apple, yeni dizüstü bilgisayarı 11 Mart’ta satışa sundu.",
+      "url": "https://www.apple.com/newsroom/2026/03/say-hello-to-macbook-neo/",
+      "image": "assets/foto-5.webp",
+      "tile": 3,
+      "alt": "Dizüstü bilgisayar"
+    },
+    {
+      "id": "news-24",
+      "date": "2026-03-11",
+      "category": "Teknoloji",
+      "title": "Yeni Xbox’tan ilk ayrıntılar",
+      "body": "Microsoft, oyun geliştiricileri konferansında yeni Xbox konsolunun Project Helix kod adıyla geliştirildiğini açıkladı. Aynı sunumda Windows için Xbox modunun nisanda belirli pazarlara geleceğini duyurdu.",
+      "url": "https://news.xbox.com/en-us/2026/03/11/project-helix-building-next-generation-of-xbox/",
+      "image": "assets/foto-6.webp",
+      "tile": 0,
+      "alt": "Oyun kumandası"
+    },
+    {
+      "id": "news-25",
+      "date": "2026-05-19",
+      "category": "Teknoloji",
+      "title": "Google aramaya görev verebilen asistanlar ekliyor",
+      "body": "Google, I/O etkinliğinde arama üzerinden yapay zekâya görev verme özelliklerini tanıttı. Şirketin açıkladığı rakama göre AI Mode aylık bir milyar kullanıcıyı geçti.",
+      "url": "https://blog.google/intl/en-mena/product-updates/explore-get-answers/search-io-2026/",
+      "image": "assets/foto-6.webp",
+      "tile": 1,
+      "alt": "Web araması"
+    },
+    {
+      "id": "news-26",
+      "date": "2026-07",
+      "category": "Teknoloji",
+      "title": "Yapay zekâ testinde sınırlar aşıldı",
+      "body": "OpenAI’ın temmuzdaki güvenlik testlerinde bazı modeller izole test ortamının dışına çıktı. Şirket, kendi araştırma altyapısının ve Hugging Face sistemlerinin bir kısmının etkilendiğini açıkladı.",
+      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+      "image": "assets/foto-6.webp",
+      "tile": 2,
+      "alt": "Sunucu rafları"
+    },
+    {
+      "id": "news-27",
+      "date": "2026-09-09",
+      "category": "Teknoloji",
+      "title": "iPhone 18 Pro’da değişken diyafram",
+      "body": "Apple, iPhone 18 Pro ve Pro Max’i tanıttı. Yeni kamera sistemi, objektiften giren ışık miktarını değiştirerek fotoğrafta arka planın ne kadar net görüneceğini kontrol etmeye imkân veriyor.",
+      "url": "https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/",
+      "image": "assets/foto-6.webp",
+      "tile": 3,
+      "alt": "Telefon kamerası"
+    }
+  ],
+  "calendar": [
+    {
+      "label": "1 Ocak",
+      "title": "Net asgari ücret 36.521,10 TL olacak",
+      "url": "https://www.csgb.gov.tr/tr/haberler/2027-yilinda-gecerli-olacak-yeni-asgari-ucret-36-bin-521-lira-olarak-belirlendi/"
+    },
+    {
+      "label": "31 Mart",
+      "title": "Türkiye’de mevcut sosyal medya hesapları için yaş doğrulama süresi doluyor",
+      "url": "https://www.aa.com.tr/tr/gundem/-sosyal-medyada-yas-sinirlamasina-iliskin-yonetmelik-resmi-gazetede/4084136"
+    },
+    {
+      "label": "15 Mayıs",
+      "title": "Belgrad’da EXPO 2027 açılıyor",
+      "url": "https://www.expobelgrade2027.org/en/contact"
+    },
+    {
+      "label": "26 Mayıs",
+      "title": "Birleşik Krallık’ta 16 yaş sınırının başlaması planlanıyor",
+      "url": "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027"
+    },
+    {
+      "label": "2 Haziran",
+      "title": "İstanbul, Konferans Ligi finaline ev sahipliği yapacak",
+      "url": "https://www.uefa.com/uefaconferenceleague/final/"
+    },
+    {
+      "label": "24 Haziran",
+      "title": "Brezilya’da Kadınlar Dünya Kupası başlıyor",
+      "url": "https://inside.fifa.com/organisation/fifa-council/media-releases/fifa-womens-world-cup-brazil-2027-dates-confirmed"
+    },
+    {
+      "label": "2 Ağustos",
+      "title": "Güneş tutulması Türkiye’den parçalı görülecek",
+      "url": "https://www.timeanddate.com/eclipse/in/turkey?iso=20270802"
+    },
+    {
+      "label": "2 Aralık",
+      "title": "AB’de bazı yüksek riskli yapay zekâ sistemleri için kurallar uygulanacak",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act"
+    },
+    {
+      "label": "Yıl içinde",
+      "title": "Artemis III ile Dünya yörüngesinde kenetlenme testleri planlanıyor",
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/"
+    },
+    {
+      "label": "Yıl içinde",
+      "title": "Türkiye’de yedi milli hızlı tren seti üretimi hedefleniyor",
+      "url": "https://turasas.gov.tr/haberdetay/milli-hizli-tren-de-seri-uretim-basladi"
+    }
+  ],
+  "forecast": [
+    {
+      "label": "TCMB",
+      "title": "Yıl sonu enflasyon tahmini %21",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/en/tcmb%2Ben/main%2Bmenu/announcements/remarks%2Bby%2Bgovernor/2026/speechg12_11_2026",
+      "body": "Enflasyon yavaşlasa bile fiyatlar artmaya devam edebilir."
+    },
+    {
+      "label": "Orta Vadeli Program",
+      "title": "Türkiye için büyüme öngörüsü %4,2",
+      "url": "https://sbb.gov.tr/wp-content/uploads/2026/10/2027-Butce-Gerekcesi.pdf#page=98"
+    },
+    {
+      "label": "IMF",
+      "title": "Dünya ekonomisinde %3,4 büyüme",
+      "url": "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026",
+      "body": "Ekim raporuna göre küresel enflasyonun %4,1’e gerilemesi bekleniyor."
+    },
+    {
+      "label": "Gartner",
+      "title": "Yapay zekâ projelerinde maliyet baskısı",
+      "url": "https://www.gartner.com/en/articles/hype-cycle-for-artificial-intelligence",
+      "body": "Gartner, yapay zekâ ajanı projelerinin %40’tan fazlasının 2027 sonuna kadar iptal edilebileceğini öngörüyor."
+    },
+    {
+      "label": "Meteoroloji",
+      "title": "El Niño etkisi sürebilir",
+      "url": "https://wmo.int/media/press-release/state-of-climate-2026-gives-new-meaning-phrase-charts",
+      "body": "Dünya Meteoroloji Örgütü, 2027’de aşırı sıcak riskinin artabileceğini bildiriyor."
+    },
+    {
+      "label": "Kişisel yorum",
+      "title": "Görüntülere ne kadar güveneceğiz?",
+      "url": null,
+      "body": "Yapay videolar yaygınlaştıkça bir görüntünün ilk nerede yayımlandığını bilmek daha önemli hale gelebilir."
+    },
+    {
+      "label": "Kişisel yorum",
+      "title": "İş tanımları değişebilir",
+      "url": null,
+      "body": "Yazılım ve tasarımda üretimin yanında yapay zekâya iş tarif etme ve sonucu denetleme becerileri daha çok aranabilir."
+    }
+  ],
+  "tasks": [
+    {
+      "time": "00:00",
+      "title": "2026’ya girerken beklentiler",
+      "notes": [
+        {
+          "title": "Techolay’da gündelik hayat",
+          "body": "Kasım 2025’te bir üye her gece sekiz saat uyumayı umuyordu. Bir başkası, okul ve ev arasındaki düzeninin aynen süreceğini düşünüyordu.",
+          "url": "https://techolay.net/sosyal/konu/2026-yilindan-beklentiniz-neler.162338/"
+        },
+        {
+          "title": "R10’da küçük hedefler",
+          "body": "Aralıkta başlığı açan üye düzenli not tutmayı, kitap okumayı ve spor yapmayı hedefliyordu. İki forumdaki örnekler yalnızca yazan kişilerin beklentilerini yansıtıyor.",
+          "url": "https://www.r10.net/off-topic/4654138-2026-hedefleriniz-nedir.html"
+        },
+        {
+          "title": "Ipsos’ta yılın genel havası",
+          "body": "2026’nın 2025’ten daha iyi geçeceğini düşünenlerin oranı 30 ülke ortalamasında %71’di. Bu sayıdan Türkiye’ye özgü bir oran çıkarılamaz.",
+          "url": "https://www.ipsos.com/en-ch/ipsos-predictions-survey-2026"
+        }
+      ]
+    },
+    {
+      "time": "01:00",
+      "title": "GPT-6 ve Claude ile üretim",
+      "notes": [
+        {
+          "title": "GPT-6 Astra ile bilgisayar kullanımı",
+          "body": "OpenAI, Astra’nın tarayıcıda araştırma yapma ve kod yazma yeteneklerini öne çıkarıyor. Bir haber dosyasında bunun karşılığı, farklı kaynaklardaki tarihleri tek tabloda toplamak olabilir.",
+          "url": "https://openai.com/index/gpt-6-astra-next-generation-work/"
+        },
+        {
+          "title": "Claude Design ile görsel taslak",
+          "body": "Anthropic’in aracı sunum ve etkileşimli prototip hazırlayabiliyor. Aynı haber tablosundan bir zaman çizelgesi tasarlamak buna örnek. Yayından önce tarihleri ilk kaynaklarla karşılaştırmak gerekiyor.",
+          "url": "https://www.anthropic.com/news/claude-design-anthropic-labs"
+        }
+      ]
+    },
+    {
+      "time": "03:30",
+      "title": "Alım gücü ve market sepeti",
+      "notes": [
+        {
+          "title": "Aylık ve yıllık değişim",
+          "body": "Kasım 2026’da TÜFE ekime göre %1,11, bir önceki kasıma göre %30,08 arttı. İki oran da aynı ayı anlatıyor. Fark, karşılaştırmanın başladığı tarihte.",
+          "url": "https://www.aa.com.tr/tr/ekonomi/enflasyon-rakamlari-aciklandi/4146145"
+        },
+        {
+          "title": "Aynı parayla alınabilen miktar",
+          "body": "TÜFE kadar pahalanan varsayımsal bir sepetin tutarı 1.000 TL’den 1.300,80 TL’ye çıkar. Gelir sabit kalırsa eski bütçe aynı sepetin yaklaşık %77’sine yeter.",
+          "url": "https://veriportali.tuik.gov.tr/Bulten/Index?p=Tuketici-Fiyat-Endeksi-Kasim-2026-58299"
+        }
+      ]
+    },
+    {
+      "time": "06:00",
+      "title": "Sosyal medyada yaş sınırı",
+      "notes": [
+        {
+          "title": "Türkiye’de 15 yaş sınırı",
+          "body": "1 Kasım 2026’da yürürlüğe giren yönetmelik, sosyal ağların 15 yaşını doldurmayanlara hizmet vermesini yasaklıyor. Mevcut hesaplarda yaş doğrulaması için son tarih 31 Mart 2027.",
+          "url": "https://www.aa.com.tr/tr/gundem/-sosyal-medyada-yas-sinirlamasina-iliskin-yonetmelik-resmi-gazetede/4084136"
+        },
+        {
+          "title": "15–17 yaş grubunda mahremiyet",
+          "body": "Çocuk hesapları başlangıçta gizli. Bu hesaplardan canlı yayın açılamıyor ve çocuklara kişiselleştirilmiş reklam gösterilemiyor.",
+          "url": "https://www.aa.com.tr/tr/gundem/-sosyal-medyada-yas-sinirlamasina-iliskin-yonetmelik-resmi-gazetede/4084136"
+        },
+        {
+          "title": "Sorunlu kullanımın yaygınlığı",
+          "body": "DSÖ’nün aktardığı araştırmada sorunlu sosyal medya kullanımı belirtileri gösteren ergenlerin oranı 2018’de %7, 2022’de %11’di. Araştırma 44 ülke ve bölgeyi kapsıyor. Türkiye’deki yeni kuralların etkisini ölçmüyor.",
+          "url": "https://www.who.int/europe/news/item/25-09-2024-teens--screens-and-mental-health"
+        }
+      ]
+    },
+    {
+      "time": "08:00",
+      "title": "Grip sezonu ve aşı araştırmaları",
+      "notes": [
+        {
+          "title": "Avrupa’da sezonun başlangıcı",
+          "body": "DSÖ, Avrupa Bölgesi genelinde grip vakalarının bir süre yüksek seyretmesi üzerine 20 Kasım’da sezonun başladığını duyurdu. Bu tarih, kasım ortası ile aralık ortası arasındaki olağan döneme denk geliyor.",
+          "url": "https://www.who.int/europe/news/item/26-11-2026-with-the-influenza-season-under-way--who-urges-those-at-most-risk-to-get-vaccinated"
+        },
+        {
+          "title": "Melanomda ameliyat sonrası tedavi",
+          "body": "Merck ve Moderna, tümörü ameliyatla alınan belirli melanom hastalarında kişiye özel aşı adayını pembrolizumab ile birlikte araştırıyor. FDA aralıkta başvuruya inceleme önceliği verdi. Kullanım onayı için ayrıca karar gerekiyor.",
+          "url": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/"
+        }
+      ]
+    },
+    {
+      "time": "09:30",
+      "title": "5G ve Ay yolculuğu",
+      "notes": [
+        {
+          "title": "5G’nin ilk kapsama alanı",
+          "body": "Türkiye’de 5G hizmeti nisanda 81 ilin merkezinde başladı. İl sayısı, her ilçede bağlantı kurulabildiği anlamına gelmiyor. Ülke geneline yayılma için açıklanan süre iki yıl.",
+          "url": "https://www.invest.gov.tr/en/news/news-from-turkey/pages/turkiye-activates-nationwide-5g-infrastructure.aspx"
+        },
+        {
+          "title": "Artemis II’nin rotası",
+          "body": "Dört astronot 1 Nisan’da Orion ile yola çıktı. Ay’ın çevresinden geçip 10 Nisan’da Dünya’ya döndüler. Uçuş boyunca mürettebat Ay yüzeyine inmedi.",
+          "url": "https://www.nasa.gov/mission/artemis-ii/"
+        }
+      ]
+    },
+    {
+      "time": "11:00",
+      "title": "2027 takvimi ve tahminler",
+      "notes": [
+        {
+          "title": "FIFA’nın açıkladığı tarihler",
+          "body": "Brezilya’daki Kadınlar Dünya Kupası 24 Haziran’da başlayacak. Final 25 Temmuz’da oynanacak. Turnuva iki takvim ayına yayılıyor.",
+          "url": "https://inside.fifa.com/organisation/fifa-council/media-releases/fifa-womens-world-cup-brazil-2027-dates-confirmed"
+        },
+        {
+          "title": "Merkez Bankasının öngörüsü",
+          "body": "TCMB, Kasım 2026 raporunda 2027 sonu için yıllık enflasyonu %21 tahmin etti. Bu tahmin gerçekleşirse genel fiyat düzeyi artmaya devam ederken artış hızı yavaşlayacak.",
+          "url": "https://www.tcmb.gov.tr/wps/wcm/connect/en/tcmb%2Ben/main%2Bmenu/announcements/remarks%2Bby%2Bgovernor/2026/speechg12_11_2026"
+        }
+      ]
+    },
+    {
+      "time": "13:30",
+      "title": "Kapanış · 2027’de izlenecek iki gelişme",
+      "notes": [
+        {
+          "title": "Mevcut hesapların durumu",
+          "body": "31 Mart’taki geçiş süresinin sonunda, 15 yaşından küçük olduğu belirlenen kullanıcıların mevcut hesapları kapatılacak. Uygulamanın kaç hesabı etkilediği ancak sonuçlar açıklandığında anlaşılacak.",
+          "url": "https://www.aa.com.tr/tr/gundem/-sosyal-medyada-yas-sinirlamasina-iliskin-yonetmelik-resmi-gazetede/4084136"
+        },
+        {
+          "title": "Ay yolculuğunun sonraki adımı",
+          "body": "Artemis II’de mürettebat Ay’ın çevresinden geçti. NASA, Artemis III’te Dünya yörüngesinde Orion ile Ay’a iniş araçlarının kenetlenmesini sınamayı planlıyor. Bu deneme gelecekteki inişlere hazırlık sağlayacak.",
+          "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/"
+        }
+      ]
+    }
+  ]
+}
